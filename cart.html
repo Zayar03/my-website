@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+</head>
+<body>
+    <header>
+        <div class="headerContainer">
+            <div class="logo">
+                <h1>Bean Boutique</h1>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="coffeeProducts.html">Product</a></li>
+                    <li><a href="event.html">Event</a></li>
+                    <li><a href="contactus.html">Contact Us</a></li>
+                    <li><a href="brewingEq.html">Brewing Equipment</a></li>
+                    <li><a href="offer.html">Offer</a></li>
+                </ul>
+            </nav>
+            
+            <div class="login">
+                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                <a href="#">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- spooping cart -->
+     <section class="cart_section">
+        <h2 class="products_heading1">Select your coffee products</h2>
+
+        <div class="cart">
+            <table>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th style="display: none;"></th>
+                </tr>
+
+                <tr>
+                    <td>
+                        <div class="cart_info">
+                            <img src="./photos/Civet_Coffee_BP.jpg" alt="">
+                            <div>
+                                <p>Civet Coffee</p>
+                                <small>Price: $ 200</small>
+                                <br>
+                                <a href="#">Remove</a>
+                            </div>
+                        </div>
+                    </td>
+                    <td>$ 200</td>
+                    <td><input type="number" value="0" class="cart_quantity" min="0" max="10"></td>
+                    <td>$ 200</td>
+                    <td><button>Add to Cart</button></td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <div class="cart_info">
+                            <img src="./photos/House_Blend.jpg" alt="">
+                            <div>
+                                <p>House Blend</p>
+                                <small>Price: $ 40</small>
+                                <br>
+                                <a href="#">Remove</a>
+                            </div>
+                        </div>
+                    </td>
+                    <td>$ 40</td>
+                    <td><input type="number" value="0" class="cart_quantity" min="0" max="10"></td>
+                    <td>$ 40</td>
+                    <td><button>Add to Cart</button></td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <div class="cart_info">
+                            <img src="./photos/Espresso_Rost.jpg" alt="">
+                            <div>
+                                <p>Espresso Blend</p>
+                                <small>Price: $ 45</small>
+                                <br>
+                                <a href="#">Remove</a>
+                            </div>
+                        </div>
+                    </td>
+                    <td>$ 45</td>
+                    <td><input type="number" value="0" class="cart_quantity" min="0" max="10"></td>
+                    <td>$ 45</td>
+                    <td><button>Add to Cart</button></td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <div class="cart_info">
+                            <img src="./photos/Coffee_Grinder.jpg" alt="">
+                            <div>
+                                <p>Coffee Grinder</p>
+                                <small>Price: $ 60</small>
+                                <br>
+                                <a href="#">Remove</a>
+                            </div>
+                        </div>
+                    </td>
+                    <td>$ 60</td>
+                    <td><input type="number" value="0" class="cart_quantity" min="0" max="10"></td>
+                    <td>$ 60</td>
+                    <td><button>Add to Cart</button></td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <div class="cart_info">
+                            <img src="./photos/French_press_coffee.jpg" alt="">
+                            <div>
+                                <p>French Press</p>
+                                <small>Price: $ 70</small>
+                                <br>
+                                <a href="#">Remove</a>
+                            </div>
+                        </div>
+                    </td>
+                    <td>$ 70</td>
+                    <td><input type="number" value="0" class="cart_quantity" min="0" max="10" ></td>
+                    <td>$ 70</td>
+                    <td><button>Add to Cart</button></td>
+                </tr>
+            </table>
+
+            <div class="total_price1">
+            <table>
+                <tr>
+                    <td>Subtotal</td>
+                    <td>$139.8</td>
+                </tr>
+                <tr>
+                    <td>Tax</td>
+                    <td>3%</td>
+                </tr>
+                <tr>
+                    <td>Total</td>
+                    <td>$143.9</td>
+                </tr>
+            </table>
+        </div>
+        </div>
+     </section>
+
+     <!-- Footer -->
+ <footer>
+        <div class="company">
+            <img src="./photos/BeanBoutique.png" alt="">
+            <h3>Bean Boutique</h3>
+            <p>A place where coffee meets you.</p>
+        </div>
+
+        <div class="info">
+            <h3>Explore</h3>
+            <ul>
+                <li>About</li>
+                <li>Blog</li>
+                <li>Service</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html"></a>Home</li>
+                <li><a href="product.html"></a>Product</li>
+                <li><a href="event.html"></a>Events</li>
+                <li><a href="contactus.html"></a>Contact Us</li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h3>Social Media</h3>
+            <div class="icons">
+                <i class="fa-brands fa-tiktok"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

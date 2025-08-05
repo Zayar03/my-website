@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+</head>
+<body onload="showPopup()">
+    <header>
+        <div class="headerContainer">
+            <div class="logo">
+                <h1>Bean Boutique</h1>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="coffeeProducts.html">Product</a></li>
+                    <li><a href="event.html">Event</a></li>
+                    <li><a href="contactus.html">Contact Us</a></li>
+                    <li><a href="brewingEq.html">Brewing Equipment</a></li>
+                    <li><a href="offer.html">Offer</a></li>
+                </ul>
+            </nav>
+            
+            <div class="login">
+                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                <a href="#">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- pop up -->
+
+    <div id="popup" class="box">
+        <div class="boxContent">
+            <span onclick="hidePopup()" class="close">&times;</span>
+            <h2>Get 10% OFF Your First Purchase</h2>
+            <p>Sign up with your email to receive discount code.</p>
+            <input type="email" id ="email" placeholder="Enter Your Email" required>
+            <button type="button" class="btnClaim" onclick="submitEmail()">Claim Discount</button>
+        </div>
+    </div>
+
+    <!-- home_page -->
+    <div class="home_page">
+        <div class="home_title">
+        <h2>Welcome to our Bean Bliss </h2>
+        <h2>Coffee Seed Shop <i class="fa-solid fa-spa"></i></h2>
+        </div>
+        <div class="home_title1">
+        <h2>Every coffee bean has a story.</h2>
+        <h2>Better beans, Better coffee.</h2>
+        </div>
+        <div class="shop_now">
+            <button onclick="window.location.href = '/coffeeProducts.html';">Shop Now</button>
+        </div>
+    </div>
+
+    <!-- beans_slection -->
+    <div class="beans_title">
+        <h1>Coffee Beans Selection</h1>
+        <p>We have a wide range of coffee beans to choose from</p>
+        <p>Brazil, Vietnam, Colombia, Ethiopia, Indonesia</p>
+        <p>Medium, Medium dark, City, Full city</p>
+    </div>
+    <div class="beans_slection">
+            <div class="arabica">
+                <img src="./photos/Arabica.jpg" alt="">
+                <h2>Arabica</h2>
+                <br>
+                <p>Milder, more balance flavor</p>
+                <p>Often notes of fruit, floral, or chocolate</p>
+                <p>Lower caffeine content than Robusta</p>
+                <br>
+                <div>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <br>
+                <button class="btnshop_now">Add to Cart</button>
+            </div>
+            <div class="robusta">
+                <img src="./photos/Robusta.jpg" alt="">
+                <h2>Robusta</h2>
+                <br>
+                <p>Bolder, more bitter taste</p>
+                <p>Often notes of coffee, chocolate, or caramel</p>
+                <p>Higher caffeine content than Arabica</p>
+                <br>
+                <div>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <br>
+                <button class="btnshop_now">Add to Cart</button>
+            </div>
+            <div class="civet_coffee">
+                <img src="./photos/civetCoffee.jpg" alt="">
+                <h2>Civet Coffee</h2>
+                <br>
+                <p>Smooth, low-acidic taste</p>
+                <p>Complex flavor with hints of chocolate</p>
+                <p>Often has a mellow, balanced body</p>
+                <br>
+                <div>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <br>
+                <button class="btnshop_now">Add to Cart</button>
+            </div>
+    </div>
+
+    <!-- brewing_methods -->
+     <div>
+        <h1 class="brewing_methods_title">Brewing Methods</h1>
+        <p class="brewing_methods_title1">OUR FAVORITE WAY TO BREW THIS</p>
+     </div>
+    <div class="brewing_methods">
+        <div class="espresso">
+            <img src="./photos/Espresso.jpg" alt="">
+            <h2>Espresso</h2>
+            <p>15g to 20g of Ground Coffee</p>
+            <p>30ml, 25 seconds</p>
+            <h2>Better-Taste</h2>
+            <p>Better taste</p>
+            <p>Medium body</p>
+            <p>Arabica</p>
+        </div>
+        <div class="americano">
+            <img src="./photos/Americano.jpg" alt="">
+            <h2>Americano</h2>
+            <p>2 shorts, 60 ml of Espresso</p>
+            <p>90-120 ml of hot or cold water</p>
+            <h2>Better-Taste</h2>
+            <p>Addiign Orange, Psssion syrup</p>
+            <p>Enchances flavor</p>
+            <p>Syrup-hot 15ml, cold 30or35 ml</p>
+        </div>
+        <div class="cold_brew">
+            <img src="./photos/Cold_Brew_Coffee.jpg" alt="">
+            <h2>Cold Brew</h2>
+            <p>Coarsely ground coffee 85g</p>
+            <p>(960 ml) of cold water</p>
+            <p>Cover and steep in the</p>
+            <p>fridge for 12-18 hours</p>
+            <h2>Better-Taste</h2>
+            <p>Medium Dark Roast/Arabica + Robusta</p>
+        </div>
+        <div class="french_press">
+            <img src="./photos/French_press_coffee.jpg" alt="">
+            <h2>French Press</h2>
+            <p>60g of Ground coffee</p>
+            <p>900 ml of hot water</p>
+            <p>For 4 cups / 1 liter French Press</p>
+            <h2>Better-Taste</h2>
+            <p>Medium Dark Roast</p>
+            <p>Arabica + Robusta</p>
+        </div>
+    </div>
+
+    <!-- Brewing_Equipments -->
+     <div>
+        <h1 class="brewing_equipments_title">Brewing Equipments</h1>
+     </div>
+     <div class="brewing_equipments">
+        <div class="espresso_machine">
+            <img src="./photos/Espresso_machine.jpg" alt="">
+            <div class ="title_price">
+            <h2>Espresso Machine</h2>
+            <span>$ 1,500</span>
+            </div>
+            <p>Pre-infusing with water</p>
+            <p>before full pressure.</p>
+            <p>Changing tamp pressure or</p>
+            <p>grind size.</p>
+            <p>Bottomless portafilters for</p>
+            <p>cleaning.</p>
+            <br>
+            <div class="btnAdd1">
+            <button class="btnAdd">Add to Cart</button>
+            </div>
+        </div>
+        <div class="moka_pot">
+            <img src="./photos/Mokapot.jpg" alt="">
+            <div class="title_price">
+            <h2>Moka pot</h2>
+            <span>$ 100</span>
+            </div>
+            <p>Assembles the Moka pot</p>
+            <p>upside-down</p>
+            <p>Heat causes pressure to pull</p>
+            <p>coffee downward</p>
+            <p>Used for stovetop vacuum</p>
+            <p>brewing.</p>
+            <br>
+            <div class="btnAdd1">
+            <button class="btnAdd">Add to Cart</button>
+            </div>
+        </div>
+        <div class="aeropress">
+            <img src="./photos/Aeropress.jpg" alt="">
+            <div class="title_price">
+            <h2>Aeropress</h2>
+            <span>$ 100</span>
+            </div>
+            <p>Brew upside-down to</p>
+            <p>avoid early dripping</p>
+            <p>Steep 1-2 minutes, then</p>
+            <p>flip and press</p>
+            <p>Gives bolder,</p>
+            <p>richer flavor</p>
+            <br>
+            <div class="btnAdd1">
+            <button class="btnAdd">Add to Cart</button>
+            </div>
+        </div>
+        <div class="hand_drip">
+            <img src="./photos/Hand_drip.jpg" alt="">
+            <div class="title_price">
+            <h2>Hand Drip</h2>
+            <span>$ 80</span>
+            </div>
+            <p>More control over brew time</p>
+            <p>Emphasizes body and</p>
+            <p>sweetness</p>
+            <p>Blends immersion</p>
+            <p>drip clarity</p>
+            <p>for a more balanced</p>
+            <br>
+            <div class="btnAdd1">
+            <button class="btnAdd">Add to Cart</button>
+            </div>
+        </div>
+     </div>
+     <div class="view_all">
+            <button onclick="window.location.href = '/brewingEq.html';">View All Equipments</button>
+    </div>
+
+    <!-- events -->
+    <div class="events_page">
+        <div class="events_tit">
+        <h2>Upcoming Events and Discounts</h2>
+        </div>
+        <div class="events_content">
+        <p>Connect with fellow coffee enthusiasts! Sip, share stories, and sample rare brews in a cozy community setting.</p>
+        </div>
+        <div class="register_now">
+            <button onclick="window.location.href = '/event.html';">Go to Events</button>
+            
+        </div>
+    </div>
+
+    <!-- Contct Us -->
+     <div class="contact_us_title">
+        <h2>Contact Us</h2>
+        <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+        </div>
+    <div class="contact_us">
+    <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.8771111757683!2d96.15591277499604!3d16.78278848400487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1ed1a1f15fb4f%3A0x2c3fd7b20068780!2sM.S.T%20University%20(Campus%202)!5e0!3m2!1sen!2smm!4v1747111646365!5m2!1sen!2smm" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+        <div class="form">
+        <input type="text" placeholder="First name" class="name">
+        <br>
+        <input type="text" placeholder="Last name" class="name">
+        <br>
+        <input type="email" placeholder="Email" class="name">
+        <br>
+        <input type="text" placeholder="Message" class="name">
+        <br>
+        <div class="contact_us_content">
+        <p>Have questions or feedback? We'd love to hear from you!</p>
+        </div>
+        <br>
+        <button>Send</button>
+        </div>
+    </div>
+
+<!-- Footer -->
+ <footer>
+        <div class="company">
+            <img src="./photos/BeanBoutique.png" alt="">
+            <h3>Bean Boutique</h3>
+            <p>A place where coffee meets you.</p>
+        </div>
+
+        <div class="info">
+            <h3>Explore</h3>
+            <ul>
+                <li>About</li>
+                <li>Blog</li>
+                <li>Service</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html"></a>Home</li>
+                <li><a href="product.html"></a>Product</li>
+                <li><a href="event.html"></a>Events</li>
+                <li><a href="contactus.html"></a>Contact Us</li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h3>Social Media</h3>
+            <div class="icons">
+                <i class="fa-brands fa-tiktok"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+    </footer>
+
+<script>
+    function showPopup(){
+            document.getElementById("popup").style.display = "block";
+        }
+        function hidePopup(){
+            document.getElementById("popup").style.display = "none";
+        }
+
+        function submitEmail(){
+            let email = document.getElementById("email").value;
+            if(email){
+                alert("Your Discount Code is 10% OFF");
+                hidePopup();
+            }
+            else{
+                alert("Please Enter Your Email");
+            }
+        }
+</script>
+</body>
+</html>
